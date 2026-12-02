@@ -62,6 +62,7 @@
     "@types/vscode": "1.76.0",
     "@typescript-eslint/eslint-plugin": "5.57.0",
     "@typescript-eslint/parser": "5.57.0",
+    "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^2.18.0",
     "chai": "4.3.7",
     "copy-webpack-plugin": "11.0.0",
