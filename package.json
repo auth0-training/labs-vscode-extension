@@ -80,7 +80,6 @@
     "supports-color": "9.3.1",
     "ts-loader": "9.4.2",
     "typescript": "5.0.2",
-    "vscode-test": "1.6.1",
     "webpack": "^5.104.1",
     "webpack-cli": "5.0.1"
   },
